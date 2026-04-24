@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VetApp - Canine Clinical Excellence</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Public+Sans:wght@400;500;600&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    
+    <!-- Tailwind CDN with Custom Config -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-lowest": "#ffffff",
+              "surface-container": "#efeded",
+              "surface": "#fbf9f8",
+              "secondary-fixed-dim": "#93d962",
+              "surface-dim": "#dbd9d9",
+              "outline": "#727781",
+              "surface-container-low": "#f5f3f3",
+              "on-secondary": "#ffffff",
+              "on-secondary-fixed": "#0b2000",
+              "on-error": "#ffffff",
+              "on-secondary-container": "#357200",
+              "on-tertiary": "#ffffff",
+              "on-primary-fixed-variant": "#004880",
+              "on-background": "#1b1c1c",
+              "secondary": "#326b00",
+              "on-surface": "#1b1c1c",
+              "inverse-surface": "#303030",
+              "inverse-primary": "#a1c9ff",
+              "surface-variant": "#e4e2e2",
+              "surface-bright": "#fbf9f8",
+              "on-error-container": "#93000a",
+              "tertiary-fixed-dim": "#c8c6c2",
+              "surface-tint": "#1961a1",
+              "primary-container": "#005696",
+              "on-tertiary-fixed": "#1b1c19",
+              "on-primary": "#ffffff",
+              "surface-container-high": "#eae8e7",
+              "on-surface-variant": "#414750",
+              "inverse-on-surface": "#f2f0f0",
+              "tertiary-container": "#545451",
+              "primary": "#003e6f",
+              "primary-fixed": "#d2e4ff",
+              "secondary-fixed": "#aef67b",
+              "on-primary-fixed": "#001c37",
+              "on-primary-container": "#a5cbff",
+              "surface-container-highest": "#e4e2e2",
+              "error": "#ba1a1a",
+              "outline-variant": "#c1c7d2",
+              "background": "#fbf9f8",
+              "on-secondary-fixed-variant": "#245100",
+              "tertiary-fixed": "#e4e2dd",
+              "tertiary": "#3d3d3a",
+              "primary-fixed-dim": "#a1c9ff",
+              "on-tertiary-container": "#cac8c4",
+              "error-container": "#ffdad6",
+              "secondary-container": "#aef67b",
+              "on-tertiary-fixed-variant": "#474744"
+            },
+            fontFamily: {
+              "label-sm": ["Public Sans", "sans-serif"],
+              "headline-md": ["Manrope", "sans-serif"],
+              "display-md": ["Manrope", "sans-serif"],
+              "label-lg": ["Public Sans", "sans-serif"],
+              "display-lg": ["Manrope", "sans-serif"],
+              "headline-lg": ["Manrope", "sans-serif"],
+              "body-md": ["Public Sans", "sans-serif"],
+              "body-lg": ["Public Sans", "sans-serif"]
+            }
+          }
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
